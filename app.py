@@ -4,8 +4,8 @@ app = Flask(__name__)
 reports = []
 
 RECOMMENDATIONS = {
-    "Odor": "Boil water for 1 minute before drinking and avoid direct use.",
-    "Dirty/Turbid": "Filter water through a clean cloth or RO/UV purifier before use.",
+    "Odor": "Do not drink. Use another safe water source and inform the water authority.",
+    "Dirty/Turbid": "Do not drink unless properly treated. Filter and then boil, or use another safe source.",
     "Leak": "Shut off the local valve if safe and contact your municipal water board.",
     "Shortage": "Check scheduled tanker timings and store covered emergency supply.",
 }
@@ -106,5 +106,6 @@ def resolve(report_id):
 
 if __name__ == "__main__":
     app.run(debug=True)
+
 
 
